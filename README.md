@@ -4,6 +4,8 @@
 
 Create a group, split shared expenses equally, and see what each person owes or should get back. Group members can record settlements and use suggested payments to clear balances.
 
+[Open the live demo](https://split-bills-phi.vercel.app)
+
 ## Run locally
 
 Use Node.js 22.22 or newer and npm. The project uses React, Vite, Express, and TypeScript. Local development uses PostgreSQL via PGlite, an embedded build that saves data to `.data/postgres`. The Vercel deployment uses hosted PostgreSQL from Neon. [PGlite documentation](https://pglite.dev/docs/) · [Neon on Vercel](https://vercel.com/marketplace/neon)

@@ -4,10 +4,12 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist/client",
   "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/handler?__api_path=:path*" },
     { "source": "/login", "destination": "/index.html" },
     { "source": "/group/:id", "destination": "/index.html" },
-    { "source": "/auth/login", "destination": "/api/auth/login" },
-    { "source": "/users", "destination": "/api/users" },
-    { "source": "/groups/:path*", "destination": "/api/groups/:path*" }
+    { "source": "/auth/login", "destination": "/api/handler?__api_path=auth/login" },
+    { "source": "/users", "destination": "/api/handler?__api_path=users" },
+    { "source": "/groups", "destination": "/api/handler?__api_path=groups" },
+    { "source": "/groups/:path+", "destination": "/api/handler?__api_path=groups/:path+" }
   ]
 }
